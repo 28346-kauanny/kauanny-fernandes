@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Cuidado - Kauanny Fernandes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+  <h2>💜 Bem-vinda, Kauanny Fernandes</h2>
+  <input type="email" value="28346@aerdl.eu" id="email">
+  <input type="password" placeholder="Palavra-passe">
+  <button onclick="entrar()">Entrar</button>
+</div>
+
+<div id="app" class="hidden">
+<header>
+  <h1 class="glow">✨ Auto Cuidado ✨</h1>
+  <button onclick="toggleMode()">🌙/☀️</button>
+</header>
+
+<section class="cards">
+  <div class="card">💆‍♀️ Corpo</div>
+  <div class="card">🧠 Mente</div>
+  <div class="card">💖 Emoções</div>
+</section>
+
+<section class="tips">
+  <h2>Dica do dia 💜</h2>
+  <p id="tip"></p>
+  <button onclick="novaDica()">Nova dica</button>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
